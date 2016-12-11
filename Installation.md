@@ -11,7 +11,8 @@ fGAP requires several softwares installed before running the command. The instal
 1. InterProScan installation
 1. Install Python modules
 
-## Download fGAP<a name="download"></a>
+<a name="download"></a>
+## Download fGAP
 Download fGAP using GitHub clone. Suppose we are installing fGAP in your $HOME directory, but you are free to change the location.
 
 cd $HOME
