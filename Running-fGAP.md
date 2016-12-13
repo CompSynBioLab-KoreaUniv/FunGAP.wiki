@@ -6,7 +6,7 @@ Assume you downloaded fGAP in `$HOME/fGAP`
 
 Usage of `download_sister_orgs.py`
 ```
-python $HOME/fGAP/fgap/download_sister_orgs.py\
+python $HOME/fGAP/download_sister_orgs.py\
  --download_dir <download_directory>\
  --taxon <taxon>\
  --num_sisters <number_of_sisters>\
