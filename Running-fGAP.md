@@ -43,7 +43,7 @@ To run fGAP, you need three main arguments
  - Transcriptomic reads (FASTQ)
  - Protein database (FASTA)
 
-Currently, fgap gets only `Illumina paired-end` reads files. The file names of two paired-end reads should have idential suffixes like 'XX_1.fastq' and 'XX_2.fastq'. The prefixes should be same for two paired-end files. For example, File names would be like `hyphae_1.fastq` and `hyphae_2.fastq`.
+Currently, fGAP gets only **Illumina paired-end** reads files. The file names of two paired-end reads should have idential suffixes like `XX_1.fastq` and `XX_2.fastq`. The prefixes should be same for two paired-end files. For example, File names would be like `hyphae_1.fastq` and `hyphae_2.fastq`.
 
 Usage (Assume you downloaded fGAP in $HOME/fGAP)
 ```
