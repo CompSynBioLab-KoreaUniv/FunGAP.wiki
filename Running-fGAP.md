@@ -17,7 +17,7 @@ E-mail address is needed for NCBI Entrez.
 
 Example command
 ```
-python $HOME/fGAP/fgap/download_sister_orgs.py\
+python $HOME/fGAP/download_sister_orgs.py\
  --download_dir sister_orgs\
  --taxon "Schizophyllum"\
  --num_sisters 3\
