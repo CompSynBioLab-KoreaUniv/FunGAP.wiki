@@ -58,6 +58,8 @@ python $HOME/fGAP/fgap/fgap.py\
  --num_cores <number_of_cpus_to_be_used>\
 ```
 
+- Organism ID will be used in naming gene ID. For example, gene IDs would be like `Hypma_00001.t1`, `Hypma_00002.t1`, and so on.
+
 ### Augustus species
 You should provide one `augustus_species` used in Augustus.<br>
 This is the list what Augustus provides.
@@ -98,8 +100,6 @@ Ascomycota | Schizosaccharomycetes | Schizosaccharomyces pombe | schizosaccharom
 Basidiomycota | Ustilaginomycetes | Ustilago maydis | ustilago_maydis |
 Ascomycota | Saccharomycetes | Yarrowia lipolytica | yarrowia_lipolytica |
 
-- Organism ID will be used in naming gene ID
-
 ## Output
 Final output will be located in output directory you gave in the arguments
 
@@ -107,8 +107,5 @@ Final output will be located in output directory you gave in the arguments
 - fgap_output.gff3
 - fgap_output_stats.html
 
---------------------
-4. Trouble-shootings
---------------------
-
-This is very beta version of the software, so please don't hesistate reporting any bug or error you have encountered at mbnmbn00@korea.ac.kr or mbnmbn00@gmail.com.
+## Trouble-shootings
+This is very beta version of the software, so please don't hesitate reporting any bug or error you have encountered at mbnmbn00@korea.ac.kr or mbnmbn00@gmail.com.
