@@ -12,3 +12,7 @@ Source code is available via [GitHub](https://github.com/mbnmbn00/fgap_document)
 
 * Byoungnam Min: mbnmbn00@korea.ac.kr
 * Prof. In-Goel Choi: igchoi@korea.ac.kr
+
+## Funding
+
+This work was supported by the Cooperative Research Program for Agriculture Science & Technology Development (Project No. PJ01044003), Rural Development Administration, Republic of Korea
