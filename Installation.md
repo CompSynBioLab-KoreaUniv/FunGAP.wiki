@@ -13,7 +13,7 @@ fGAP requires several dependencies installed before running the command. The ins
 
 <a name="download"></a>
 ## Download fGAP
-Download fGAP using GitHub clone. Suppose we are installing fGAP in your $HOME directory, but you are free to change the location.
+Download fGAP using GitHub clone. Suppose we are installing fGAP in your `$HOME` directory, but you are free to change the location.
 
 ```
 cd $HOME
@@ -32,7 +32,7 @@ sudo apt-get install ncbi-blast+
 ## Trinity installation
 **Trinity** performs efficient and robust de novo reconstruction of transcriptomes from RNA-seq data. https://github.com/trinityrnaseq/trinityrnaseq/wiki
 
-Download and Install Trinity v2.2.0 using github.
+Download and install Trinity v2.2.0 using github.
 
 ```
 cd $HOME/fGAP/external
