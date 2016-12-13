@@ -165,12 +165,12 @@ http://exon.gatech.edu/genemark/braker1.html
 
 Install Braker1 and its dependencies.
 
-Copy gm_key
+Copy gm_key to `$HOME`
 ```
 cp $HOME/fGAP/external/gm_et_linux_64/gm_key ~/.gm_key
 ```
 
-Perl modules
+Install perl modules
 ```
 sudo cpan YAML
 sudo cpan App::cpanminus
@@ -197,7 +197,7 @@ https://github.com/ebi-pf-team/interproscan/wiki
 
 Install InterProScan.
 ```
-cd $HOME/fGAP/tools/
+cd $HOME/fGAP/external/
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.18-57.0/interproscan-5.18-57.0-64-bit.tar.gz
 tar -zxvf interproscan-5.18-57.0-64-bit.tar.gz
 ```
