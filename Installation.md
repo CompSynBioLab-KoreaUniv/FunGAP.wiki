@@ -47,7 +47,7 @@ make
 
 Please note that you need a proper license to use Maker2.
 
-Download and move maker-2.31.8.tgz to fGAP directory
+Download and move `maker-2.31.8.tgz` to fGAP directory
 ```
 mv maker-2.31.8.tgz $HOME/fGAP/external/
 ```
