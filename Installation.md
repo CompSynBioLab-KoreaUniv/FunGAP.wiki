@@ -47,17 +47,21 @@ make
 
 Please note that you need a proper license to use Maker2.
 
+Download and move maker-2.31.8.tgz to fGAP directory
 ```
-# Move to install directory
-cd $HOME/fGAP/tools/
+mv maker-2.31.8.tgz $HOME/fGAP/external/
+```
 
-# Download and unzip maker2 named maker-2.31.8.tgz
+Unzip maker2
+```
+cd $HOME/fGAP/external/
 tar -zxvf maker-2.31.8.tgz
+```
 
-# Install Maker2 pre-requisites
-cd maker/src
+Install Maker2 pre-requisites
+```
+cd $HOME/fGAP/external/maker/src
 sudo apt-get install libpq-dev
-sudo apt-get install exonerate # version 2.2.0
 perl Build.PL
 sudo ./Build installdeps
 ./Build installexes
@@ -65,18 +69,18 @@ sudo ./Build installdeps
 ```
 
 Configure RepeatMasker. First download repbase manually at http://www.girinst.org/server/RepBase/index.php
-Then move it to `$HOME/fGAP/maker/exe/RepeatMasker/`
+<br> Then move it to `$HOME/fGAP/external/maker/exe/RepeatMasker/`
 
 ```
-tar -zxvf repeatmaskerlibraries-20150807.tar.gz # Or whatever you downloaded
-cd $HOME/fGAP/tools/maker_2.31.8/exe/RepeatMasker/
+cd $HOME/fGAP/external/maker/exe/RepeatMasker/
+tar -zxvf repeatmaskerlibraries-20150807.tar.gz
 ./configure
 
 # **TRF PROGRAM**
 # This is the full path to the TRF program.
 # This is now used by RepeatMasker to mask simple repeats.
 # Enter path [  ]:
-path/to/fGAP/maker/exe/RepeatMasker/trf
+path/to/fGAP/external/maker/exe/RepeatMasker/trf
 
 # Add a Search Engine:
 # 1. CrossMatch: [ Un-configured ]
@@ -92,7 +96,7 @@ path/to/fGAP/maker/exe/RepeatMasker/trf
 # This is the path to the location where
 # the rmblastn and makeblastdb programs can be found.
 # Enter path [  ]:
-path/to/fGAP/maker_2.31.8/exe/RepeatMasker/rmblast/bin
+path/to/fGAP/external/maker/exe/RepeatMasker/rmblast/bin
 ```
 
 <a name="repeatmodeler"></a>
@@ -107,9 +111,9 @@ Check perl version (ensure version > 5.8.8)
 perl -v
 ```
 
-Now install RepeatModeler
+Install RepeatModeler
 ```
-cd $HOME/fGAP/tools/
+cd $HOME/fGAP/external/
 wget http://www.repeatmasker.org/RepeatModeler-open-1-0-8.tar.gz
 tar -zxvf RepeatModeler-open-1-0-8.tar.gz
 cd RepeatModeler/
@@ -119,25 +123,25 @@ perl ./configure
 # This is the path to the location where
 # the RepeatMasker program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/maker/exe/RepeatMasker/
+path/to/fGAP/external/maker/exe/RepeatMasker/
 
 # **RECON INSTALLATION PATH**
 # This is the path to the location where
 # the RECON program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/tools/RECON-1.08/bin
+path/to/fGAP/external/RECON-1.08/bin
 
 # **RepeatScout INSTALLATION PATH**
 # This is the path to the location where
 # the RepeatScout program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/tools/RepeatScout-1/
+path/to/fGAP/external/RepeatScout-1/
 
 # **TRF INSTALLATION PATH**
 # This is the path to the location where
 # the TRF program can be found.
 # Enter path [  ]:
-path/to/fGAP/maker/exe/RepeatMasker
+path/to/fGAP/external/maker/exe/RepeatMasker
 
 # Add a Search Engine:
 # 1. RMBlast - NCBI Blast with RepeatMasker extensions: [ Un-configured ]
@@ -151,7 +155,7 @@ path/to/fGAP/maker/exe/RepeatMasker
 # This is the path to the location where
 # the rmblastn and makeblastdb programs can be found.
 # Enter path [  ]:
-path/to/fGAP/maker/exe/RepeatMasker/rmblast/bin
+path/to/fGAP/external/maker/exe/RepeatMasker/rmblast/bin
 
 <a name="braker"></a>
 ## Braker1 installation
@@ -162,7 +166,7 @@ Install Braker1 and its dependencies.
 
 Copy gm_key
 ```
-cp $HOME/fGAP/tools/gm_et_linux_64/gm_key ~/.gm_key
+cp $HOME/fGAP/external/gm_et_linux_64/gm_key ~/.gm_key
 ```
 
 Perl modules
