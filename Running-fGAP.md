@@ -25,7 +25,7 @@ python $HOME/fGAP/download_sister_orgs.py\
 ```
 
 All taxon levels are allowed for `--taxon` argument, but `genus` level is appropriate.<br>
-Now make protein database
+Now make protein database.
 
 ```
 cd sister_orgs/
