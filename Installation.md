@@ -15,8 +15,8 @@ fGAP requires several dependencies installed before running the command. The ins
 ## Download fGAP
 Download fGAP using GitHub clone. Suppose we are installing fGAP in your $HOME directory, but you are free to change the location.
 
-`cd $HOME`
-`git clone https://github.com/mbnmbn00/fGAP.git`
+> cd $HOME
+> git clone https://github.com/mbnmbn00/fGAP.git
 
 <a name="blast"></a>
 ## BLAST+ installatioon
