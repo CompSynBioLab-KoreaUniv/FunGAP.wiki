@@ -156,6 +156,7 @@ path/to/fGAP/external/maker/exe/RepeatMasker
 # the rmblastn and makeblastdb programs can be found.
 # Enter path [  ]:
 path/to/fGAP/external/maker/exe/RepeatMasker/rmblast/bin
+```
 
 <a name="braker"></a>
 ## Braker1 installation
