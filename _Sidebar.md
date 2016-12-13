@@ -1,0 +1,1 @@
+![](http://www.korea.ac.kr/mbshome/mbs/university/images/img/img_1_1_5_1_3_1.gif)
