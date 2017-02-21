@@ -1,6 +1,6 @@
 ![](http://compbio.korea.ac.kr/bnmin/fgap_logo.jpg)
 
-**FunGAP (fungal Genome Annotation Pipeline)** performs gene prediction on given _genome assembly_ and _RNA-seq reads_.
+**FunGAP (fungal Genome Annotation Pipeline)** performs gene prediction on a given _genome assembly_ and _RNA-seq reads_.
 
 Source code is available via [GitHub](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/).
 
