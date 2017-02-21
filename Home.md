@@ -1,17 +1,17 @@
 ![](http://compbio.korea.ac.kr/bnmin/fgap_logo.jpg)
 
-**fGAP (fungal Genome Annotation Pipeline)** performs gene prediction on given _genome assembly_ and _RNA-seq reads_.
+**FunGAP (fungal Genome Annotation Pipeline)** performs gene prediction on given _genome assembly_ and _RNA-seq reads_.
 
-Source code is available via [GitHub](https://github.com/mbnmbn00/fgap_document).
+Source code is available via [GitHub](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/).
 
 ## License
 
-**fGAP** is freely available only for non-commercial user. Please contact igchoi@korea.ac.kr for purchasing lisence for commercial usage.
+**FunGAP** is freely available only for non-commercial user. Please contact igchoi@korea.ac.kr for purchasing license for commercial usage.
 
 ## Contact
 
 * Byoungnam Min: mbnmbn00@korea.ac.kr
-* Prof. In-Goel Choi: igchoi@korea.ac.kr
+* Prof. In-Geol Choi: igchoi@korea.ac.kr
 
 ## Funding
 
