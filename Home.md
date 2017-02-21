@@ -11,7 +11,7 @@ The source code is available via [GitHub](https://github.com/CompSynBioLab-Korea
 ## Contact
 
 * Project manager: Byoungnam Min (mbnmbn00@korea.ac.kr)
-* Principle investigator: Prof. In-Geol Choi (igchoi@korea.ac.kr)
+* Principal investigator: Prof. In-Geol Choi (igchoi@korea.ac.kr)
 
 ## Funding
 
