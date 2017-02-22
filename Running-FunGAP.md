@@ -1,12 +1,12 @@
 ## Preparing protein database
 
-fGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For this, we provide a script `download_sister_orgs.py` to build a protein database for your own genome using NCBI API.
+FunGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For this, we provide a script `download_sister_orgs.py` to build a protein database for your own genome using NCBI API.
 
-Assume you downloaded fGAP in `$HOME/fGAP`
+Assume you downloaded FunGAP in `$HOME/FunGAP`
 
 Usage of `download_sister_orgs.py`
 ```
-python $HOME/fGAP/download_sister_orgs.py\
+python $HOME/FunGAP/download_sister_orgs.py\
  --download_dir <download_directory>\
  --taxon <taxon>\
  --num_sisters <number_of_sisters>\
@@ -17,7 +17,7 @@ E-mail address is needed for NCBI Entrez.
 
 Example command.
 ```
-python $HOME/fGAP/download_sister_orgs.py\
+python $HOME/FunGAP/download_sister_orgs.py\
  --download_dir sister_orgs\
  --taxon "Schizophyllum"\
  --num_sisters 3\
@@ -32,22 +32,22 @@ cd sister_orgs/
 zcat ./*faa > prot_db.faa
 ```
 
-You can now input `prot_db.faa` to fGAP as `PROTEIN DATABASE`. 
+You can now input `prot_db.faa` to FunGAP as `PROTEIN DATABASE`. 
 
 
-## Running fGAP
+## Running FunGAP
 
-To run fGAP, you need three main arguments
+To run FunGAP, you need three main arguments
 
  - Genome assembly (FASTA)
  - Transcriptomic reads (FASTQ)
  - Protein database (FASTA)
 
-Currently, fGAP gets only **Illumina paired-end** reads files. The file names of two paired-end reads should have idential prefixes like `XX_1.fastq` and `XX_2.fastq`. For example, File names would be like `hyphae_1.fastq` and `hyphae_2.fastq`.
+Currently, FunGAP gets only **Illumina paired-end** reads files. The file names of two paired-end reads should have idential prefixes like `XX_1.fastq` and `XX_2.fastq`. For example, File names would be like `hyphae_1.fastq` and `hyphae_2.fastq`.
 
-Usage (Assume you downloaded fGAP in $HOME/fGAP)
+Usage (Assume you downloaded FunGAP in $HOME/FunGAP)
 ```
-python $HOME/fGAP/fgap/fgap.py\
+python $HOME/FunGAP/fungap.py\
  --output_dir <output_directory>\
  --trans_read_files <transcriptome_reads_fastqs>\
  --project_name <project_name_without_space>\
@@ -103,9 +103,9 @@ Ascomycota | Saccharomycetes | Yarrowia lipolytica | yarrowia_lipolytica |
 ## Output
 Final output will be located in output directory you gave in the arguments
 
-- fgap_output_prot.faa
-- fgap_output.gff3
-- fgap_output_stats.html
+- fungap_output_prot.faa
+- fungap_output.gff3
+- fungap_output_stats.html
 
 ## Trouble-shootings
 This is very beta version of the software, so please don't hesitate reporting any bug or error you have encountered at mbnmbn00@korea.ac.kr or mbnmbn00@gmail.com.
