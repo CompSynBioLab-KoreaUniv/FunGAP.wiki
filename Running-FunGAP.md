@@ -1,6 +1,6 @@
 ## Preparing protein database
 
-FunGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For this, we provide a script `download_sister_orgs.py` to build a protein database for your own genome using NCBI API.
+FunGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For convenience, we provide a script `download_sister_orgs.py` to build your own protein database for your genome using NCBI API.
 
 Assume you downloaded FunGAP in `$HOME/FunGAP`
 
@@ -43,7 +43,7 @@ To run FunGAP, you need three main arguments
  - Transcriptomic reads (FASTQ)
  - Protein database (FASTA)
 
-Currently, FunGAP gets only **Illumina paired-end** reads files. The file names of two paired-end reads should have idential prefixes like `XX_1.fastq` and `XX_2.fastq`. For example, File names would be like `hyphae_1.fastq` and `hyphae_2.fastq`.
+Currently, FunGAP gets only **Illumina paired-end** reads files. The file names of two paired-end reads should have identical prefixes like `XX_1.fastq` and `XX_2.fastq`. For example, File names will be like `hyphae_1.fastq` and `hyphae_2.fastq`.
 
 Usage (Assume you downloaded FunGAP in $HOME/FunGAP)
 ```
@@ -58,7 +58,7 @@ python $HOME/FunGAP/fungap.py\
  --num_cores <number_of_cpus_to_be_used>\
 ```
 
-- Organism ID will be used in naming gene ID. For example, gene IDs would be like `Hypma_00001.t1`, `Hypma_00002.t1`, and so on.
+- Organism ID will be used in naming gene ID. For example, gene IDs will look like `Hypma_00001.t1`, `Hypma_00002.t1`, and so on.
 
 ### Augustus species
 You should provide one `augustus_species` used in Augustus.<br>
@@ -66,7 +66,7 @@ This is the list what Augustus provides.
 
 Phylum | Class | Species | augustus_species |
 --- | --- | --- | ---
-Ascomycota | Eurotiomycetes | Aspergillus fumigatus | aspergillus_fumigatus |
+Ascomycota | Eurotiomycetes | *Aspergillus fumigatus* | aspergillus_fumigatus |
 Ascomycota | Eurotiomycetes | Aspergillus nidulans | aspergillus_nidulans |
 Ascomycota | Eurotiomycetes | Aspergillus oryzae | aspergillus_oryzae |
 Ascomycota | Eurotiomycetes | Aspergillus terreus | aspergillus_terreus |
