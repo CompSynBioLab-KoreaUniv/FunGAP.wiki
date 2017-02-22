@@ -1,8 +1,8 @@
-# Installation of fGAP
+# Installation of FunGAP
 
-fGAP requires several dependencies installed before running the command. The installation procedure described here was intensely tested on Ubuntu 14.04 LTS.
+FunGAP requires several dependencies installed before running. The installation procedure described here was intensely tested on Ubuntu 14.04 LTS.
 
-1. [Download fGAP](#download)
+1. [Download FunGAP](#download)
 1. [BLAST+ installation](#blast)
 1. [Trinity installation](#trinity)
 1. [Maker2 installation](#maker)
@@ -12,12 +12,12 @@ fGAP requires several dependencies installed before running the command. The ins
 1. [Install Python modules](#pythonmodules)
 
 <a name="download"></a>
-## Download fGAP
-Download fGAP using GitHub clone. Suppose we are installing fGAP in your `$HOME` directory, but you are free to change the location.
+## Download FunGAP
+Download FunGAP using GitHub clone. Suppose we are installing fGAP in your `$HOME` directory, but you are free to change the location.
 
 ```
 cd $HOME
-git clone https://github.com/mbnmbn00/fGAP.git
+git clone https://github.com/CompSynBioLab-KoreaUniv/FunGAP.git
 ```
 
 <a name="blast"></a>
@@ -30,12 +30,12 @@ sudo apt-get install ncbi-blast+
 
 <a name="trinity"></a>
 ## Trinity installation
-**Trinity** performs efficient and robust de novo reconstruction of transcriptomes from RNA-seq data. https://github.com/trinityrnaseq/trinityrnaseq/wiki
+**Trinity** performs efficient and robust de novo reconstruction of transcriptomes from RNA sequencing data. https://github.com/trinityrnaseq/trinityrnaseq/wiki
 
 Download and install Trinity v2.2.0 using github.
 
 ```
-cd $HOME/fGAP/external
+cd $HOME/FunGAP/external
 git clone https://github.com/trinityrnaseq/trinityrnaseq.git
 cd trinityrnaseq
 make
@@ -43,18 +43,18 @@ make
 
 <a name="maker"></a>
 ## Maker2 installation
-**Maker2** is an eay-to-use annotation pipeline designed for emerging model organism genomes. http://www.gmod.org/wiki/MAKER
+**Maker2** is an easy-to-use annotation pipeline designed for emerging model organism genomes. http://www.gmod.org/wiki/MAKER
 
 Please note that you need a proper license to use Maker2.
 
-Download and move `maker-2.31.8.tgz` to fGAP directory
+Download and move `maker-2.31.8.tgz` to your FunGAP directory
 ```
-mv maker-2.31.8.tgz $HOME/fGAP/external/
+mv maker-2.31.8.tgz $HOME/FunGAP/external/
 ```
 
 Unzip maker2
 ```
-cd $HOME/fGAP/external/
+cd $HOME/FunGAP/external/
 tar -zxvf maker-2.31.8.tgz
 ```
 
@@ -69,7 +69,7 @@ sudo ./Build installdeps
 ```
 
 Configure RepeatMasker. First download repbase manually at http://www.girinst.org/server/RepBase/index.php
-<br> Then move it to `$HOME/fGAP/external/maker/exe/RepeatMasker/`
+<br> Then move it to `$HOME/FunGAP/external/maker/exe/RepeatMasker/`
 
 ```
 cd $HOME/fGAP/external/maker/exe/RepeatMasker/
@@ -80,7 +80,7 @@ tar -zxvf repeatmaskerlibraries-20150807.tar.gz
 # This is the full path to the TRF program.
 # This is now used by RepeatMasker to mask simple repeats.
 # Enter path [  ]:
-path/to/fGAP/external/maker/exe/RepeatMasker/trf
+path/to/FunGAP/external/maker/exe/RepeatMasker/trf
 
 # Add a Search Engine:
 # 1. CrossMatch: [ Un-configured ]
@@ -96,7 +96,7 @@ path/to/fGAP/external/maker/exe/RepeatMasker/trf
 # This is the path to the location where
 # the rmblastn and makeblastdb programs can be found.
 # Enter path [  ]:
-path/to/fGAP/external/maker/exe/RepeatMasker/rmblast/bin
+path/to/FunGAP/external/maker/exe/RepeatMasker/rmblast/bin
 ```
 
 <a name="repeatmodeler"></a>
@@ -123,25 +123,25 @@ perl ./configure
 # This is the path to the location where
 # the RepeatMasker program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/external/maker/exe/RepeatMasker/
+path/to/FunGAP/external/maker/exe/RepeatMasker/
 
 # **RECON INSTALLATION PATH**
 # This is the path to the location where
 # the RECON program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/external/RECON-1.08/bin
+path/to/FunGAP/external/RECON-1.08/bin
 
 # **RepeatScout INSTALLATION PATH**
 # This is the path to the location where
 # the RepeatScout program suite can be found.
 # Enter path [  ]:
-path/to/fGAP/external/RepeatScout-1/
+path/to/FunGAP/external/RepeatScout-1/
 
 # **TRF INSTALLATION PATH**
 # This is the path to the location where
 # the TRF program can be found.
 # Enter path [  ]:
-path/to/fGAP/external/maker/exe/RepeatMasker
+path/to/FunGAP/external/maker/exe/RepeatMasker
 
 # Add a Search Engine:
 # 1. RMBlast - NCBI Blast with RepeatMasker extensions: [ Un-configured ]
@@ -155,7 +155,7 @@ path/to/fGAP/external/maker/exe/RepeatMasker
 # This is the path to the location where
 # the rmblastn and makeblastdb programs can be found.
 # Enter path [  ]:
-path/to/fGAP/external/maker/exe/RepeatMasker/rmblast/bin
+path/to/FunGAP/external/maker/exe/RepeatMasker/rmblast/bin
 ```
 
 <a name="braker"></a>
@@ -167,7 +167,7 @@ Install Braker1 and its dependencies.
 
 Copy gm_key to `$HOME`
 ```
-cp $HOME/fGAP/external/gm_et_linux_64/gm_key ~/.gm_key
+cp $HOME/FunGAP/external/gm_et_linux_64/gm_key ~/.gm_key
 ```
 
 Install perl modules
@@ -220,5 +220,5 @@ sudo pip install networkx
 
 You can check if fGAP is correctly installed.
 ```
-python $HOME/fGAP/check_dependencies.py -o tmp
+python $HOME/FunGAP/check_dependencies.py -o tmp
 ```
