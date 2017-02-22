@@ -101,7 +101,7 @@ path/to/FunGAP/external/maker/exe/RepeatMasker/rmblast/bin
 
 <a name="repeatmodeler"></a>
 ## RepeatModeler installation
-**RepeatModeler** is a de-novo repeat family identification and modeling package.
+**RepeatModeler** is a *de novo* repeat family identification and modeling package.
 http://www.repeatmasker.org/RepeatModeler.html
 
 Install RepeatModeler and its dependencies.
