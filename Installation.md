@@ -68,7 +68,7 @@ sudo ./Build installdeps
 ./Build install
 ```
 
-Configure RepeatMasker. First download repbase manually at http://www.girinst.org/server/RepBase/index.php
+Configure RepeatMasker. First, download repbase manually from http://www.girinst.org/server/RepBase/index.php
 <br> Then move it to `$HOME/FunGAP/external/maker/exe/RepeatMasker/`
 
 ```
