@@ -216,6 +216,8 @@ Install needed modules
 sudo pip install biopython
 sudo pip install numpy
 sudo pip install networkx
+sudo pip install matplotlib
+sudo pip install markdown2
 ```
 
 You can check if FunGAP is correctly installed.
