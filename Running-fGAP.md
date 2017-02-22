@@ -1,6 +1,6 @@
 ## Preparing protein database
 
-fGAP requires `PROTEIN DATABASE` in FASTA file. We recommend 3 or 4 relatives' proteome to save running time. For this, we provide a script `download_sister_orgs.py` to build a protein database for your own genome using NCBI API.
+fGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For this, we provide a script `download_sister_orgs.py` to build a protein database for your own genome using NCBI API.
 
 Assume you downloaded fGAP in `$HOME/fGAP`
 
