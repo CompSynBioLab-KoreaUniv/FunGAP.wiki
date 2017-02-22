@@ -30,7 +30,7 @@ sudo apt-get install ncbi-blast+
 
 <a name="trinity"></a>
 ## Trinity installation
-**Trinity** performs efficient and robust de novo reconstruction of transcriptomes from RNA sequencing data. https://github.com/trinityrnaseq/trinityrnaseq/wiki
+**Trinity** performs efficient and robust *de novo* reconstruction of transcriptomes from RNA sequencing data. https://github.com/trinityrnaseq/trinityrnaseq/wiki
 
 Download and install Trinity v2.2.0 using github.
 
