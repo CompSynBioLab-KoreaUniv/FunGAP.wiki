@@ -106,7 +106,7 @@ http://www.repeatmasker.org/RepeatModeler.html
 
 Install RepeatModeler and its dependencies.
 
-Check perl version (ensure version > 5.8.8)
+Check perl version (ensure version >5.8.8)
 ```
 perl -v
 ```
