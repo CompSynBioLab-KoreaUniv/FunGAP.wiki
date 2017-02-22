@@ -8,6 +8,7 @@ FunGAP requires several dependencies installed before running. The installation 
 1. [Maker2 installation](#maker)
 1. [RepeatModeler installation](#repeatmodeler)
 1. [Braker1 installation](#braker)
+1. [BUSCO Installation](#busco)
 1. [InterProScan installation](#interproscan)
 1. [Install Python modules](#pythonmodules)
 
@@ -188,6 +189,18 @@ sudo cpanm YAML
 For bamtools,
 ```
 sudo apt-get install zlib1g-dev
+```
+
+<a name="busco"></a>
+## BUSCO Installation
+**Busco**: Benchmarking Universal Single-Copy Orthologs
+http://busco.ezlab.org/
+
+Download BUSCO dataset.
+```
+cd $HOME/FunGAP/data/
+wget http://busco.ezlab.org/v1/files/fungi_buscos.tar.gz
+tar -zxvf fungi_buscos.tar.gz
 ```
 
 <a name="interproscan"></a>
