@@ -45,7 +45,7 @@ make
 ## Maker2 installation
 **Maker2** is an easy-to-use annotation pipeline designed for emerging model organism genomes. http://www.gmod.org/wiki/MAKER
 
-**\#\#\#Please note that you need a proper license to use Maker2. \#\#\#**
+**\#\#\# Please note that you need a proper license to use Maker2. \#\#\#**
 
 Download and move `maker-2.31.8.tgz` to your FunGAP directory
 ```
