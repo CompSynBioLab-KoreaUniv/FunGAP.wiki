@@ -13,7 +13,7 @@ FunGAP requires several dependencies installed before running. The installation 
 
 <a name="download"></a>
 ## Download FunGAP
-Download FunGAP using GitHub clone. Suppose we are installing fGAP in your `$HOME` directory, but you are free to change the location.
+Download FunGAP using GitHub clone. Suppose we are installing FunGAP in your `$HOME` directory, but you are free to change the location.
 
 ```
 cd $HOME
@@ -60,7 +60,7 @@ tar -zxvf maker-2.31.8.tgz
 
 Install Maker2 pre-requisites
 ```
-cd $HOME/fGAP/external/maker/src
+cd $HOME/FunGAP/external/maker/src
 sudo apt-get install libpq-dev
 perl Build.PL
 sudo ./Build installdeps
@@ -72,7 +72,7 @@ Configure RepeatMasker. First download repbase manually at http://www.girinst.or
 <br> Then move it to `$HOME/FunGAP/external/maker/exe/RepeatMasker/`
 
 ```
-cd $HOME/fGAP/external/maker/exe/RepeatMasker/
+cd $HOME/FunGAP/external/maker/exe/RepeatMasker/
 tar -zxvf repeatmaskerlibraries-20150807.tar.gz
 ./configure
 
@@ -113,7 +113,7 @@ perl -v
 
 Install RepeatModeler
 ```
-cd $HOME/fGAP/external/
+cd $HOME/FunGAP/external/
 wget http://www.repeatmasker.org/RepeatModeler-open-1-0-8.tar.gz
 tar -zxvf RepeatModeler-open-1-0-8.tar.gz
 cd RepeatModeler/
@@ -197,14 +197,14 @@ https://github.com/ebi-pf-team/interproscan/wiki
 
 Install InterProScan.
 ```
-cd $HOME/fGAP/external/
+cd $HOME/FunGAP/external/
 wget ftp://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/5.18-57.0/interproscan-5.18-57.0-64-bit.tar.gz
 tar -zxvf interproscan-5.18-57.0-64-bit.tar.gz
 ```
 
 <a name="pythonmodules"></a>
 ## Install Python modules
-fGAP requires several python modules and they can be installed by pip.
+FunGAP requires several python modules and they can be installed by pip.
 
 Install pip
 ```
@@ -218,7 +218,7 @@ sudo pip install numpy
 sudo pip install networkx
 ```
 
-You can check if fGAP is correctly installed.
+You can check if FunGAP is correctly installed.
 ```
 python $HOME/FunGAP/check_dependencies.py -o tmp
 ```
