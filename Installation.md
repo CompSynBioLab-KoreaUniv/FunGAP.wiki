@@ -226,7 +226,7 @@ sudo apt-get install python-pip
 
 Install needed modules
 ```
-sudo pip install biopython
+sudo pip install biopython  # version 1.65 tested
 sudo pip install numpy
 sudo pip install networkx
 sudo pip install matplotlib
