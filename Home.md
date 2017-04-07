@@ -1,4 +1,4 @@
-![](http://compbio.korea.ac.kr/bnmin/fungap_logo.jpg)
+![](http://compbio.korea.ac.kr/bnmin/fungap/fungap_logo.jpg)
 
 **FunGAP (fungal Genome Annotation Pipeline)** performs gene prediction on a given _genome assembly_ and _mRNA sequencing reads_.
 
