@@ -4,6 +4,9 @@
 
 The source code is available via [GitHub](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/).
 
+1. Installation guide
+2. Usage
+
 ## License
 
 **FunGAP** is freely available only for non-commercial user. Please contact igchoi@korea.ac.kr for purchasing license for commercial usage.
