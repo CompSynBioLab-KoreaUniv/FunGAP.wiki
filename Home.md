@@ -4,9 +4,8 @@
 
 The source code is available via [GitHub](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/).
 
-[1. Installation guide](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/wiki/Installation)
-
-[2. Usage](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/wiki/Running-FunGAP)
+1. [Installation guide](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/wiki/Installation)
+2. [Usage](https://github.com/CompSynBioLab-KoreaUniv/FunGAP/wiki/Running-FunGAP)
 
 ## License
 
