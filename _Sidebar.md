@@ -1,4 +1,4 @@
-![](http://compbio.korea.ac.kr/bnmin/emblem_01.gif)
+![](http://compbio.korea.ac.kr/bnmin/globalsymbol_korea1_large.gif)
 
 
-![](http://compbio.korea.ac.kr/bnmin/csbllogo2.jpg)
+![](http://compbio.korea.ac.kr/bnmin/fungap_logo.jpg)
