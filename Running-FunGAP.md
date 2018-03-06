@@ -1,6 +1,10 @@
-Once you successfully installed FunGAP scripts and required softwares in an appropriate directory, now you have to prepare the protein database for evidence-based annotation.
+## To-have list for running FunGAP
+1. assembled genome fasta (nucleotide sequences; e.g. .fna)
+2. RNA-seq reads (transcriptomic data) for the 'evidence-based' annotation (at the moment, only paired-end reads from illumina platform are acceptable; see later for `CASE EXAMPLE`) 
+3. `PROTEIN DATABASE` (a set of protein sequences) for the 'homology-based' annotation.
 
 ## Preparing protein database
+Once you successfully installed FunGAP scripts and required softwares in an appropriate directory, next step is preparing the `PROTEIN DATABASE` for the homology-based annotation.
 
 FunGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For convenience, we provide a script `download_sister_orgs.py` to build your own protein database for your genome using NCBI API.
 
