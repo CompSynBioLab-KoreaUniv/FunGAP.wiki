@@ -1,3 +1,5 @@
+Once you successfully installed FunGAP scripts and required softwares in an appropriate directory, now you have to prepare the protein database for evidence-based annotation.
+
 ## Preparing protein database
 
 FunGAP requires `PROTEIN DATABASE` in FASTA file. We recommend three or four relatives' proteome to save running time. For convenience, we provide a script `download_sister_orgs.py` to build your own protein database for your genome using NCBI API.
