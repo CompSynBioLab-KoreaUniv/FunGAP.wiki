@@ -9,7 +9,7 @@ The source code is available via [GitHub](https://github.com/CompSynBioLab-Korea
 
 ## License
 
-**FunGAP** is freely available only for non-commercial user. Please contact igchoi@korea.ac.kr for purchasing license for commercial usage.
+**FunGAP** is freely available only for non-commercial user. Please, contact Prof. In-Geol Choi (email: igchoi at korea.ac.kr) for the licensing for the commercial usage.
 
 ## Contact
 
