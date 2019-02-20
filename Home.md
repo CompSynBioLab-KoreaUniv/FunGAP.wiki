@@ -1,4 +1,4 @@
-![](http://compbio.korea.ac.kr/bnmin/fungap/fungap_logo-01.png)
+# [](http://compbio.korea.ac.kr/bnmin/fungap/fungap_logo-01.png)
 
 ***
 
