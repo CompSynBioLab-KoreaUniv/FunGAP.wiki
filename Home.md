@@ -1,5 +1,5 @@
 # [](http://compbio.korea.ac.kr/bnmin/fungap/fungap_logo-01.png)
-# FunGAP: Fungal Genome Annotation Pipeline v1.1.0
+# FunGAP: Fungal Genome Annotation Pipeline v1.0.1
 
 **Last updated: Jan 7, 2019**
 
@@ -9,7 +9,7 @@ Reference: Byoungnam Min,  Igor V Grigoriev, and In-Geol Choi, **FunGAP: Fungal 
 
 ***
 
-# Installation of FunGAP v1.1.0 (Jan 2019)
+# Installation of FunGAP v1.0.1 (Jan 2019)
 
 Because FunGAP implements many dependent programs, you may encounter issues during
 installation. Please don't hesitate to post on *Issues* or contact me (mbnmbn00@gmail.com) for help.
